@@ -142,6 +142,8 @@ flowchart LR
     kruershof --> renate["Renate Reimann Energiemedizin"]
     kruershof --> nptrucks["NP Trucks"]
     kruershof --> goldantik["Das Gold und Antikhaus"]
+    kruershof --> shardrunner["Shard Runner<br/><i>Mobile Game · Godot</i>"]
+    kruershof --> neonbastion["Neon Bastion<br/><i>Mobile Game · Godot</i>"]
 
     john --> independent
     independent --> flashy["FlashyVendor<br/><i>USA · Luxury Jewelry</i>"]
@@ -155,9 +157,33 @@ flowchart LR
     classDef project fill:#171717,stroke:#8b8b8b,color:#f5f5f5
     class john root
     class kruershof,leadupfront,independent,rawlens branch
-    class dietz,orthozentrum,autocenter,dachdecker,smaragd,schweriner,nptrucks,renate,artwussow,pala,goldantik,realty,steven,flashy,operations,portal,workbench project
+    class dietz,orthozentrum,autocenter,dachdecker,smaragd,schweriner,nptrucks,renate,artwussow,pala,goldantik,shardrunner,neonbastion,realty,steven,flashy,operations,portal,workbench project
     linkStyle default stroke:#8b8b8b
 ```
+
+## Games
+
+<div align="center">
+  <table align="center">
+    <thead>
+      <tr><th>Game</th><th>Type</th><th>Built with</th><th>Play</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="left"><strong>Shard Runner</strong></td>
+        <td align="left">Offline 3D hovercraft combat runner</td>
+        <td align="left">Godot · GDScript</td>
+        <td align="left"><a href="https://play.google.com/store/apps/details?id=de.kruershofdigital.shardrunner">Google Play</a></td>
+      </tr>
+      <tr>
+        <td align="left"><strong>Neon Bastion</strong></td>
+        <td align="left">Offline 3D tower defense</td>
+        <td align="left">Godot · GDScript</td>
+        <td align="left"><a href="https://play.google.com/store/apps/details?id=de.kruershofdigital.neonbastion">Google Play</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ## Systems
 
