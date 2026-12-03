@@ -51,9 +51,14 @@
         <td align="left"><a href="https://palagroup.de">Visit website</a></td>
       </tr>
       <tr>
-        <td align="left"><strong>Pala Realty</strong></td>
+        <td align="left"><strong>Pala Kalender</strong></td>
+        <td align="left">Germany · Car Dealer Booking App</td>
+        <td align="left">Private app</td>
+      </tr>
+      <tr>
+        <td align="left"><strong>Vomstein Immobilien</strong></td>
         <td align="left">Germany · Real Estate</td>
-        <td align="left"><a href="https://pala-real-estate.com">Visit website</a></td>
+        <td align="left"><a href="https://vomstein-immobilien.de/">Visit website</a></td>
       </tr>
       <tr>
         <td align="left"><strong>Smaragdblüte</strong></td>
@@ -133,7 +138,8 @@ flowchart LR
     john --> kruershof
     kruershof --> orthozentrum["Orthopädiezentrum Magdeburg"]
     kruershof --> pala["PALA Consulting Group"]
-    kruershof --> realty["Pala Realty"]
+    kruershof --> kalender["Pala Kalender<br/><i>Private booking app</i>"]
+    kruershof --> vomstein["Vomstein Immobilien"]
     kruershof --> smaragd["Smaragdblüte"]
     kruershof --> artwussow["ARTWussow"]
     kruershof --> autocenter["Autocenter Mülheim Göksu"]
@@ -157,7 +163,7 @@ flowchart LR
     classDef project fill:#171717,stroke:#8b8b8b,color:#f5f5f5
     class john root
     class kruershof,leadupfront,independent,rawlens branch
-    class dietz,orthozentrum,autocenter,dachdecker,smaragd,schweriner,nptrucks,renate,artwussow,pala,goldantik,shardrunner,neonbastion,realty,steven,flashy,operations,portal,workbench project
+    class dietz,orthozentrum,autocenter,dachdecker,smaragd,schweriner,nptrucks,renate,artwussow,pala,goldantik,shardrunner,neonbastion,kalender,vomstein,steven,flashy,operations,portal,workbench project
     linkStyle default stroke:#8b8b8b
 ```
 
