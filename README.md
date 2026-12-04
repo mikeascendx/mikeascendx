@@ -21,7 +21,7 @@
     </thead>
     <tbody>
       <tr>
-        <td align="left"><strong>AfterTheyClick Workbench</strong></td>
+        <td align="left"><strong>LeadUpFront Workbench</strong></td>
         <td align="left">Philippines · Business Systems Workbench</td>
         <td align="left"><a href="https://app.leadupfront.com">Private · Sign in</a></td>
       </tr>
@@ -124,7 +124,7 @@ flowchart LR
     john["John Mike Asuncion<br/><i>AI Operator · Software Builder</i>"]
     aftertheyclick["AfterTheyClick<br/><i>Philippines · Growth & Business Development Systems Agency</i>"]
     rawlens["RawLens PH<br/><i>Philippines · Photography</i>"]
-    workbench["AfterTheyClick Workbench<br/><i>Page · Canvas · Database views</i>"]
+    workbench["LeadUpFront Workbench<br/><i>Page · Canvas · Database views</i>"]
     kruershof["Krüershof Digital<br/><i>Germany · Web Design Agency</i>"]
     independent["Independent Work"]
     dietz["Dietz Webdesign<br/><i>Predecessor · Original agency</i>"]
