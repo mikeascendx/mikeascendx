@@ -21,7 +21,7 @@
     </thead>
     <tbody>
       <tr>
-        <td align="left"><strong>LeadUpFront Workbench</strong></td>
+        <td align="left"><strong>AfterTheyClick Workbench</strong></td>
         <td align="left">Philippines · Business Systems Workbench</td>
         <td align="left"><a href="https://app.leadupfront.com">Private · Sign in</a></td>
       </tr>
@@ -122,16 +122,16 @@
 ```mermaid
 flowchart LR
     john["John Mike Asuncion<br/><i>AI Operator · Software Builder</i>"]
-    leadupfront["LeadUpFront<br/><i>Philippines · Growth & Business Development Systems Agency</i>"]
+    aftertheyclick["AfterTheyClick<br/><i>Philippines · Growth & Business Development Systems Agency</i>"]
     rawlens["RawLens PH<br/><i>Philippines · Photography</i>"]
-    workbench["LeadUpFront Workbench<br/><i>Page · Canvas · Database views</i>"]
+    workbench["AfterTheyClick Workbench<br/><i>Page · Canvas · Database views</i>"]
     kruershof["Krüershof Digital<br/><i>Germany · Web Design Agency</i>"]
     independent["Independent Work"]
     dietz["Dietz Webdesign<br/><i>Predecessor · Original agency</i>"]
 
-    john --> leadupfront
-    leadupfront --> workbench
-    leadupfront --> rawlens
+    john --> aftertheyclick
+    aftertheyclick --> workbench
+    aftertheyclick --> rawlens
     rawlens --> operations["Operations Platform<br/><i>Private business system</i>"]
     rawlens --> portal["Customer Portal<br/><i>Private booking system</i>"]
 
@@ -162,7 +162,7 @@ flowchart LR
     classDef branch fill:#bdbdbd,stroke:#111111,color:#111111,stroke-width:2px
     classDef project fill:#171717,stroke:#8b8b8b,color:#f5f5f5
     class john root
-    class kruershof,leadupfront,independent,rawlens branch
+    class kruershof,aftertheyclick,independent,rawlens branch
     class dietz,orthozentrum,autocenter,dachdecker,smaragd,schweriner,nptrucks,renate,artwussow,pala,goldantik,shardrunner,neonbastion,kalender,vomstein,steven,flashy,operations,portal,workbench project
     linkStyle default stroke:#8b8b8b
 ```
