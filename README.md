@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
 
 <p align="center">
-  <a href="https://mikeascend.pages.dev">
+  <a href="https://mike.asunarc.com/">
     <img
       src="./assets/portfolio-hero.png"
       alt="John Mike's developer workspace — visit the portfolio"
